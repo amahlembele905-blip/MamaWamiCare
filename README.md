@@ -21,19 +21,19 @@ Moms supporting each other is at the heart of MamaWamiCare.
 - Privacy Policy - POPIA
 
 ## Screenshots
-![Home](screenshots/home.png)
-![Pregnancy Guide](screenshots/pregnancy-guide.png)
-![Pregnancy Guide 2](screenshots/pregnancy-guide-2.png)
-![Mom Care](screenshots/mom-care.png)
-![Mom Care 2](screenshots/mom-care-2.png)
-![Baby Growth](screenshots/baby-growth.png)
-![After Birth](screenshots/after-birth.png)
-![Comfort Corner](screenshots/comfort-corner.png)
-![Chatbot](screenshots/chatbot.png)
-![Chatbot 2](screenshots/chatbot-2.png)
-![Login](screenshots/login.png)
-![Register](screenshots/register.png)
-![Privacy](screenshots/privacy.png)
+![Home](screenshots/home.jpg)
+![Pregnancy Guide](screenshots/pregnancy-guide.jpg)
+![Pregnancy Guide 2](screenshots/pregnancy-guide-2.jpg)
+![Mom Care](screenshots/mom-care.jpg)
+![Mom Care 2](screenshots/mom-care-2.jpg)
+![Baby Growth](screenshots/baby-growth.jpg)
+![After Birth](screenshots/after-birth.jpg)
+![Comfort Corner](screenshots/comfort-corner.jpg)
+![Chatbot](screenshots/chatbot.jpg)
+![Chatbot 2](screenshots/chatbot-2.jpg)
+![Login](screenshots/login.jpg)
+![Register](screenshots/register.jpg)
+![Privacy](screenshots/privacy.jpg)
 
 ## Tech Stack
 HTML, CSS, JavaScript, Python, Flask, SQLite
