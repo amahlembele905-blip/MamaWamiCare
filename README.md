@@ -22,17 +22,17 @@ Moms supporting each other is at the heart of MamaWamiCare.
 
 ## Screenshots
 ![Home](screenshots/home.jpg)
-![Pregnancy Guide](screenshots/pregnancy-guide.jpg)
-![Pregnancy Guide 2](screenshots/pregnancy-guide-2.jpg)
-![Mom Care](screenshots/mom-care.jpg)
-![Mom Care 2](screenshots/mom-care-2.jpg)
-![Baby Growth](screenshots/baby-growth.jpg)
-![After Birth](screenshots/after-birth.jpg)
-![Comfort Corner](screenshots/comfort-corner.jpg)
+![Pregnancy Guide](<screenshots/pregnancy guide.jpg>)
+![Pregnancy Guide 2](<screenshots/pregnancy guide 2.jpg>)
+![Mom Care](<screenshots/momcare - before &after.jpg>)
+![Mom Care 2](<screenshots/mom care - before &after2.jpg>)
+![Baby Growth](<screenshots/baby growth.jpg>)
+![After Birth](<screenshots/afterbirth .jpg>)
+![Comfort Corner](<screenshots/mama comfort corner.jpg>)
 ![Chatbot](screenshots/chatbot.jpg)
-![Chatbot 2](screenshots/chatbot-2.jpg)
+![Chatbot 2](screenshots/chatbot2.jpg)
 ![Login](screenshots/login.jpg)
-![Register](screenshots/register.jpg)
+![Register](<screenshots/register .jpg>)
 ![Privacy](screenshots/privacy.jpg)
 
 ## Tech Stack
